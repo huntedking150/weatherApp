@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="main-container" id="main-container">
+      <h1>Weather App</h1>
+      <p>Welcome to the Weather App!</p>
+
+      <form action="get-weather" method="GET" id="weather-form">
+        <button type="submit" class="get-weather-btn" id="get-weather-btn">
+          Get Weather
+        </button>
+        <select name="city" id="city-select" class="city-select">
+          <option value="">Select a city</option>
+          <option value="New York">New York</option>
+          <option value="Los Angeles">Los Angeles</option>
+          <option value="Chicago">Chicago</option>
+          <option value="Paris">Paris</option>
+          <option value="Tokyo">Tokyo</option>
+          <option value="London">London</option>
+        </select>
+      </form>
+
+      <div id="weather-result" class="weather-result">
+        <img class="result-element" src="" alt="" id="weather-icon" />
+        <p class="result-element" id="main-temperature"></p>
+        <p class="result-element" id="feels-like"></p>
+        <p class="result-element" id="humidity"></p>
+        <p class="result-element" id="wind"></p>
+        <p class="result-element" id="wind-gust"></p>
+        <p class="result-element" id="weather-main"></p>
+        <p class="result-element" id="location"></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

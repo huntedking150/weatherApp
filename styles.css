@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.main-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  gap: 20px;
+  background-color: #f0f0f0;
+}
+
+.get-weather-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  color: #fff;
+  background-color: #06294f;
+  border: 2px solid #125399;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.city-select {
+  padding: 10px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+}
+
+.weather-result {
+  background-color: #c2a2a2bc;
+  width: 300px;
+  height: max-content;
+  padding: 20px;
+}
+
+.result-element {
+  margin-top: 10px;
+  font-size: 18px;
+  color: #333;
+  font-weight: bold;
+}
